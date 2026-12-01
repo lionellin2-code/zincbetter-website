@@ -1,0 +1,49 @@
+# robots.txt — Fujian Zincbetter New Materials Co., Ltd. (ZincBetter)
+# 部署位置：GitHub Pages 仓库根目录（zincbetter-website/robots.txt）
+# 生效域名：https://lionellin2-code.github.io/zincbetter-website/
+# 版本：v1.0  2026-11-30
+
+# ------------------------------------------------------------------
+# 策略说明（企业已确认）：
+#   允许所有搜索爬虫 + 所有 AI 训练/检索爬虫抓取公开产品与技术页面。
+#   公开页面均经审核，不含工艺诀窍/客户机密/未公开研发数据，
+#   故不限制 GPTBot / CCBot / Google-Extended 等训练类爬虫。
+# ------------------------------------------------------------------
+
+User-agent: *
+Allow: /
+
+# --- OpenAI（训练 + ChatGPT Search 检索都允许）---
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+
+# --- Google（Googlebot 负责传统搜索 + AI Overviews/AI Mode；Google-Extended 训练 token）---
+User-agent: Googlebot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+# --- Anthropic ---
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+
+# --- Perplexity ---
+User-agent: PerplexityBot
+Allow: /
+
+# --- Common Crawl ---
+User-agent: CCBot
+Allow: /
+
+# --- Microsoft / Bing ---
+User-agent: Bingbot
+Allow: /
+
+# 站点地图
+Sitemap: https://lionellin2-code.github.io/zincbetter-website/sitemap.xml

@@ -1,0 +1,112 @@
+<!--
+  JSON-LD 结构化数据 — ZincBetter 首页
+  部署位置：注入 /index.html（中文首页）与 /en/index.html（英文首页）的 <head> 或 <body> 末尾
+  版本：v1.0  2026-11-30
+  依据：GEO 前期调查 + 官网技术诊断（补 structured data 缺口）
+  说明：CAS 口径已确认 —— 碱式氯化锌 TBZC = 12167-79-2；活性氧化锌 ZnO = 1314-13-2
+-->
+
+<!-- ============ Organization（公司实体） ============ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Fujian Zincbetter New Materials Co., Ltd.",
+  "alternateName": "ZincBetter",
+  "legalName": "福建锌必得新材料有限公司",
+  "url": "https://lionellin2-code.github.io/zincbetter-website/",
+  "logo": "https://lionellin2-code.github.io/zincbetter-website/LOGO_full.png",
+  "description": "Fujian Zincbetter New Materials Co., Ltd. is a high-tech enterprise focused on zinc-based new materials, manufacturing Active Zinc Oxide and Basic Zinc Chloride (TBZC).",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No.12 Gongye Road, Fengdu Industrial Zone",
+    "addressLocality": "Gutian County",
+    "addressRegion": "Fujian",
+    "addressCountry": "CN"
+  },
+  "telephone": "+86-139-5009-0658",
+  "email": "ZincBetter@outlook.com",
+  "sameAs": []
+}
+</script>
+
+<!-- ============ WebSite + SearchAction（可选） ============ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ZincBetter",
+  "url": "https://lionellin2-code.github.io/zincbetter-website/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Fujian Zincbetter New Materials Co., Ltd."
+  }
+}
+</script>
+
+<!-- ============ Product: 碱式氯化锌 TBZC（CAS 12167-79-2，已确认） ============ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Basic Zinc Chloride (TBZC) — Zinc Hydroxychloride",
+  "alternateName": ["Tetrabasic Zinc Chloride", "Zinc Chloride Hydroxide Monohydrate", "TBZC"],
+  "identifier": "12167-79-2",
+  "description": "Basic Zinc Chloride (Zn5(OH)8Cl2·H2O), feed/food grade zinc source supplement, manufactured per GB/T 22546-2008.",
+  "url": "https://lionellin2-code.github.io/zincbetter-website/products/basic-zinc-chloride/",
+  "image": "https://lionellin2-code.github.io/zincbetter-website/LOGO_full.png",
+  "brand": { "@type": "Brand", "name": "ZincBetter" },
+  "manufacturer": { "@type": "Organization", "name": "Fujian Zincbetter New Materials Co., Ltd." },
+  "category": "Feed Additive Zinc Source",
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "CAS", "value": "12167-79-2" },
+    { "@type": "PropertyValue", "name": "Molecular Formula", "value": "Zn5(OH)8Cl2·H2O" },
+    { "@type": "PropertyValue", "name": "Standard", "value": "GB/T 22546-2008" },
+    { "@type": "PropertyValue", "name": "Zinc Content (Zn)", "value": ">= 58.06%" },
+    { "@type": "PropertyValue", "name": "Chlorine (Cl)", "value": "12.00% ~ 12.86%" }
+  ]
+}
+</script>
+
+<!-- ============ Product: 活性氧化锌 ZnO（CAS 1314-13-2） ============ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Active Zinc Oxide",
+  "alternateName": ["Rubber Grade Zinc Oxide", "Active ZnO", "Vulcanization Grade Zinc Oxide"],
+  "identifier": "1314-13-2",
+  "description": "Active Zinc Oxide (ZnO), chloride-ammonium wet process, high specific surface area for rubber vulcanization, manufactured per HG/T 2572-2020.",
+  "url": "https://lionellin2-code.github.io/zincbetter-website/products/active-zinc-oxide/",
+  "image": "https://lionellin2-code.github.io/zincbetter-website/LOGO_full.png",
+  "brand": { "@type": "Brand", "name": "ZincBetter" },
+  "manufacturer": { "@type": "Organization", "name": "Fujian Zincbetter New Materials Co., Ltd." },
+  "category": "Rubber Compounding Additive",
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "CAS", "value": "1314-13-2" },
+    { "@type": "PropertyValue", "name": "Molecular Formula", "value": "ZnO" },
+    { "@type": "PropertyValue", "name": "Standard", "value": "HG/T 2572-2020" },
+    { "@type": "PropertyValue", "name": "Specific Surface Area (BET)", "value": ">= 45 m2/g" },
+    { "@type": "PropertyValue", "name": "Zinc Oxide (ZnO, dry basis)", "value": ">= 99.5%" }
+  ]
+}
+</script>
+
+<!-- ============ BreadcrumbList（首页） ============ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lionellin2-code.github.io/zincbetter-website/" }
+  ]
+}
+</script>
+
+<!--
+  使用说明：
+  1. 把上述各 <script> 块粘贴到首页 HTML 的 <head>（推荐）或 </body> 前。
+  2. 部署后，用 Google Rich Results Test / Rich Results 验证器 校验无错误。
+  3. 后续每个产品独立页（/products/xxx/）时，把对应 Product 块移到该产品页，并补全该页专属 BreadcrumbList。
+  4. 英文页（/en/）使用相同结构，内容为英文，url 指向英文 URL，并加 hreflang。
+-->
